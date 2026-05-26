@@ -1,0 +1,77 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+body {
+    background-color:hsl(30, 38%, 92%);
+    display: flex;
+justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#card {
+    background-color: hsl(0, 0%, 100%);
+    width: 600px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+#cardDescription {
+    padding: 2em;
+    }
+
+p {
+    color:hsl(228, 12%, 48%) ;
+}
+    
+#cardPrice{
+    display: flex;
+    
+    align-items: center;
+    font-family: "Fraunces";
+    gap: 20px;
+    margin-top: -30px;
+
+}
+#newPrice {
+    font-size: 20px;
+    color:hsl(158, 36%, 37%);
+    font-weight: bold;
+}
+
+#oldPrice{
+    font-size: 14px;
+
+}
+#category {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+
+}
+
+#productDescription {
+    line-height: 1.4;
+
+
+}
+button {
+    background-color: hsl(158, 42%, 18%);
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+button:hover{
+    background-color: hsl(158, 36%, 37%);
+}

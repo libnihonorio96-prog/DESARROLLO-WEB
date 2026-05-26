@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#contenedor{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    gap: 30px;
+    
+        
+}
+p{
+    background-color: blue;
+}

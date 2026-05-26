@@ -1,0 +1,20 @@
+#cajaPrincipal {
+    background-color: blue;
+    height: 50px;
+    width: 50px;
+    border-radius: 4px;
+    transform: ;
+    
+}
+.cajas {
+    background-color: pink;
+    height: 100px;
+}
+/* rotate - girar*/
+/* scale - escala*/
+/* translate - primero se necesita su valor en x y luego en y : translate(100px, 100px);*/
+/* skew - le da una inclimacion*/
+/* #cajaPrincipal:hover { - par que se mueva al pasar el cursor*/
+/* filter - añade filtro (blur, drop shadow,*/
+/* transition - */
+

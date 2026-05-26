@@ -1,0 +1,13 @@
+div{
+    height: 300px;
+    width: 300px;
+    background-color: beige;
+    padding: 50px;
+    border: 50px,solid,blueviolet;
+    margin: 20px;
+    
+}
+#CajaTotal{
+    height: 1400;
+    width: 140;
+}
